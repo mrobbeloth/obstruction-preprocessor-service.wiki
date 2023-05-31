@@ -36,3 +36,4 @@ Docker
    3. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
 2. Ubuntu 22.04 LTS
 3. [PlantUML](https://plantuml.com/download) and Java for design support
+4. [OpenCV](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7) with CUDA support
