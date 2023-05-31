@@ -1,38 +1,38 @@
 # Overview of Obstruction Research SPUR '23
 
-**Goal**: Identify obstructed images using neural network (NN) better than with the multi-pronged approach with Obstruction[https://github.com/mrobbeloth/obstruction] codebase.
+**Goal**: Identify obstructed images using neural network (NN) better than with the multi-pronged approach with [Obstruction](https://github.com/mrobbeloth/obstruction) Obstruction codebase.
 
-Services:
+## Services:
 1. Pre-processing service/processor
 2. Exemplar-processing processor
 3. Matching-processor
 4. Data-store service/processor
 5. Visualization processor
 
-Datastore:
+## Datastore:
 HDF5 w/ C++ bindings from full images to pre-processed images to characterization data from images
 
-Visualization Options:
+## Visualization Options:
 1. Sci-plot
 2. Matplotlib
 3. Plplot (from obstruction research)
 
-Document generation:
+## Document generation:
 1. Doxygen for code
 2. Apache POI for documents, spreadsheets, etc. 
 3. LibHaru for PDFs
 
-Image Processing and NN (Java used Weka):
+## Image Processing and NN (Java used Weka):
 1. Start with OpenCV w/ intrinsic and GPU support
 2. Move down to CUDA low-level code if needed
 
-Development/Production Reproducibility:
+## Development/Production Reproducibility:
 Docker
 
-Development Environment:
-1. Visual Studio Code[https://code.visualstudio.com/docs/?dv=linux64_deb] w/ Extensions:
+## Development Environment:
+1. [Visual Studio Code](https://code.visualstudio.com/docs/?dv=linux64_deb) w/ Extensions:
    1. C/C++ from Microsoft v1.15.4
    2. C/C++ Extension Pack from Microsoft v1.3.0
    3. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
 2. Ubuntu 22.04 LTS
-3. PlantUML[https://plantuml.com/download] and Java for design support
+3. [PlantUML](https://plantuml.com/download) and Java for design support
