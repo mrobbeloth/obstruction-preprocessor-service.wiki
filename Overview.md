@@ -35,3 +35,4 @@ Development Environment:
    2. C/C++ Extension Pack from Microsoft v1.3.0
    3. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
 2. Ubuntu 22.04 LTS
+3. PlantUML[https://plantuml.com/download] and Java for design support
