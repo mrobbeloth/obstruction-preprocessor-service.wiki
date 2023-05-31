@@ -23,12 +23,15 @@ Document generation:
 3. LibHaru for PDFs
 
 Image Processing and NN (Java used Weka):
-1. Start with OpenCV w/ intrinsics and GPU support
+1. Start with OpenCV w/ intrinsic and GPU support
 2. Move down to CUDA low-level code if needed
 
 Development/Production Reproducibility:
 Docker
 
 Development Environment:
-1. Visual Studio Code
+1. Visual Studio Code[https://code.visualstudio.com/docs/?dv=linux64_deb] w/ Extensions:
+   1. C/C++ from Microsoft v1.15.4
+   2. C/C++ Extension Pack from Microsoft v1.3.0
+   3. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
 2. Ubuntu 22.04 LTS
