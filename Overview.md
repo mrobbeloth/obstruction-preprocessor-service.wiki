@@ -37,3 +37,4 @@ Docker
 2. Ubuntu 22.04 LTS
 3. [PlantUML](https://plantuml.com/download) and Java for design support
 4. [OpenCV](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7) with CUDA support
+     1. For more help, check these links: [CUDA Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
