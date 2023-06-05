@@ -37,4 +37,4 @@ Docker
 2. Ubuntu 22.04 LTS
 3. [PlantUML](https://plantuml.com/download) and Java for design support
 4. [OpenCV](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7) with CUDA support
-     1. For more help, check these links: [Data Science Guide](https://towardsdatascience.com/opencv-cuda-aws-ec2-no-more-tears-60af2b751c46), [How to for 'No Installation Candidate'](https://gist.github.com/zuyu/7d5682a5c75282c596449758d21db5ed), [GCC Version Compatability](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
+     1. For more help, check these links: [Data Science Guide](https://towardsdatascience.com/opencv-cuda-aws-ec2-no-more-tears-60af2b751c46), [How to for 'No Installation Candidate'](https://gist.github.com/zuyu/7d5682a5c75282c596449758d21db5ed), [GCC Version Compatability (Use Version 7)](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
