@@ -33,7 +33,11 @@ Docker
 1. [Visual Studio Code](https://code.visualstudio.com/docs/?dv=linux64_deb) w/ Extensions:
    1. C/C++ from Microsoft v1.15.4
    2. C/C++ Extension Pack from Microsoft v1.3.0
-   3. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
+   3. C/C++ Themes from Microsoft v2.0.0
+   4. Nsight Visual Studio Code Edition from NVIDIA v2023.2.32887604
+   5. CMake twxs v0.0.17
+   6. CMake Tools from Microsoft v1.14.33
+   7. GitHub Pull Requests and Issues from GitHub v0.64.0
 2. Ubuntu 22.04 LTS
 3. [PlantUML](https://plantuml.com/download) and Java for design support
 4. [OpenCV](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7) with CUDA support
