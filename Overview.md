@@ -38,6 +38,7 @@ Docker
    5. CMake twxs v0.0.17
    6. CMake Tools from Microsoft v1.14.33
    7. GitHub Pull Requests and Issues from GitHub v0.64.0
+   8. Add this line to the project's include paths to connect opencv2: "/usr/local/include/opencv4/opencv2/**"
 2. Ubuntu 22.04 LTS
 3. [PlantUML](https://plantuml.com/download) and Java for design support
 4. [OpenCV](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7) with CUDA support
