@@ -3,6 +3,7 @@
         Once you have build its libraries with g++-7, specifically 
         version 7.5.0, you may update to the latest version of c++
      2. You may use these commands to update and select alternative compiler versions (replace 10 10 with the version number you desire):
+          sudo apt -y install gcc-10 g++-10
           sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
           sudo update-alternatives --config g++
           g++ --version
