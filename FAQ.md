@@ -7,3 +7,4 @@
           sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
           sudo update-alternatives --config g++
           g++ --version
+     3. Your version of C++ when compiling may not line up with the version you expect it will compile in. Be sure to specify the c++ version the compiler will use.
