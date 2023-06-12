@@ -8,3 +8,8 @@
           sudo update-alternatives --config g++
           g++ --version
      3. Your version of C++ when compiling may not line up with the version you expect it will compile in. Be sure to specify the c++ version the compiler will use.
+
+# Why isn't my CUDA program compiling?
+     1. Use 'sudo update-alternatives --config g++' and change your g++ instance to any version 7 or below.
+     2. 'Make' your program again and see if the issue is resolved. 
+     2a. If OpenCV refuses to work later, it is most likely because it needs a newer version of g++ (10 or above is recommended)
