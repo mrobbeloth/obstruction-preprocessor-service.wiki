@@ -13,3 +13,6 @@
      1. Use 'sudo update-alternatives --config g++' and change your g++ instance to any version 7 or below.
      2. 'Make' your program again and see if the issue is resolved. 
      2a. If OpenCV refuses to work later, it is most likely because it needs a newer version of g++ (10 or above is recommended)
+
+# Useful links
+     1. https://learnopencv.com/getting-started-opencv-cuda-module/
