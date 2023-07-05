@@ -46,4 +46,4 @@ Docker
 3. [PlantUML](https://plantuml.com/download) and Java for design support
 4. [OpenCV](https://towardsdatascience.com/opencv-cuda-aws-ec2-no-more-tears-60af2b751c46) with CUDA support 
      1. Be sure to change the opencv install lines to 4.2.0, not 4.5.2 from the link below
-     2. For more help, check these links: [Depreciated Guide](https://gist.github.com/raulqf/f42c718a658cddc16f9df07ecc627be7), [How to for 'No Installation Candidate'](https://gist.github.com/zuyu/7d5682a5c75282c596449758d21db5ed), [GCC Version Compatability (Use Version 7)](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
+     2. For more help, check this gist which details our exact buildflow: [Gist](https://gist.github.com/mrobbeloth/04826688b37e157c6954f44d79d89f23)
