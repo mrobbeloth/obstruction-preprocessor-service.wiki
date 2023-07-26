@@ -47,3 +47,5 @@ Docker
 4. [OpenCV](https://towardsdatascience.com/opencv-cuda-aws-ec2-no-more-tears-60af2b751c46) with CUDA support 
      1. Be sure to change the opencv install lines to 4.2.0, not 4.5.2 from the link below
      2. For more help, check this gist which details our exact buildflow: [Gist](https://gist.github.com/mrobbeloth/04826688b37e157c6954f44d79d89f23)
+5. Extraneous libraries to the project
+     1. [Levenshteinn distance libraries](https://github.com/maxbachmann/rapidfuzz-cpp)
