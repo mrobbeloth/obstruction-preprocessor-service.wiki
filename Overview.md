@@ -50,3 +50,4 @@ Docker
 5. Extraneous libraries to the project
      1. [Levenshteinn distance libraries](https://github.com/maxbachmann/rapidfuzz-cpp)
      2. [Excel Manipulation Libraries](https://github.com/troldal/OpenXLSX#build-instructions)
+     3. [Parallel Hashmap Libraries](https://github.com/greg7mdp/parallel-hashmap)
