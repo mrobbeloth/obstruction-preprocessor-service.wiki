@@ -49,3 +49,4 @@ Docker
      2. For more help, check this gist which details our exact buildflow: [Gist](https://gist.github.com/mrobbeloth/04826688b37e157c6954f44d79d89f23)
 5. Extraneous libraries to the project
      1. [Levenshteinn distance libraries](https://github.com/maxbachmann/rapidfuzz-cpp)
+     2. [Excel Manipulation Libraries](https://github.com/troldal/OpenXLSX#build-instructions)
