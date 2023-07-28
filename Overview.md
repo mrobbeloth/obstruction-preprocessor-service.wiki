@@ -51,3 +51,4 @@ Docker
      1. [Levenshteinn distance libraries](https://github.com/maxbachmann/rapidfuzz-cpp)
      2. [Excel Manipulation Libraries](https://github.com/troldal/OpenXLSX#build-instructions)
      3. [Parallel Hashmap Libraries](https://github.com/greg7mdp/parallel-hashmap)
+     4. [PLPlot](https://sourceforge.net/p/plplot/wiki/Building_PLplot/)
