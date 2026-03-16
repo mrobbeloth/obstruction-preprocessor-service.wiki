@@ -1,0 +1,1 @@
+On your older g20cb desktop, you will need to use CUDA 11.8 and GCC 11 w/ your GTX 970 GPU. 
